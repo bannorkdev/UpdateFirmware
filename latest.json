@@ -1,0 +1,9 @@
+{
+  "model": "B5300",
+  "version": "A1.02",
+  "bin_url": "https://github.com/your-org/belink-b5300-fw/releases/download/A1.02/b5300-a1.02.bin",
+  "md5": "0123456789abcdef0123456789abcdef",
+  "size": 1048576,
+  "min_fw": "A1.00",
+  "notes": "Improve OTA and MQTT stability"
+}

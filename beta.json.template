@@ -1,0 +1,9 @@
+{
+  "model": "B5300",
+  "version": "A1.03",
+  "bin_url": "https://github.com/your-org/belink-b5300-fw/releases/download/A1.03/b5300-a1.03.bin",
+  "md5": "fedcba9876543210fedcba9876543210",
+  "size": 1052672,
+  "min_fw": "A1.00",
+  "notes": "Beta channel release"
+}
